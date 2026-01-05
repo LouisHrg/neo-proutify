@@ -400,6 +400,14 @@ const replace = [
     "name": "Xavier Niel",
     "replaceWith": "Proutier Niel"
   },
+  {
+    "name": "Sam Altman",
+    "replaceWith": "Scam Altman",
+  },
+  {
+    "name": "ChatGPT",
+    "replaceWith": "Chat-qui-pète",
+  }
 ];
 /* For copy/paste
   {
